@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		bkKgb5nItfj6u73BsDTUWRb7Vg0=
+		WleV/nEmVs/XUuelMoyR9p8T/Ac=
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		ywlGYUNIfvEf3NQpnLXTVxCEft8=
+		aSfF/RkWZzteY2PnDv7Srev+/0U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -68,17 +68,25 @@
 		<data>
 		Hx/w9bSMvxUIQ2Pa32guFYtd6Bk=
 		</data>
+		<key>api_lankasign_lankaclear_com_cert_out.der</key>
+		<data>
+		/CeIsNVMqzNbmq78Cm7c3Fjhksg=
+		</data>
+		<key>api_lankasigntest_lankaclear_com_cert_out.der</key>
+		<data>
+		HfqCffuMRRYJe/UvhI/oA0lcqVE=
+		</data>
+		<key>aunex_certificate_cert_out.der</key>
+		<data>
+		KW9PMtnMbZSTMV5dHrNchOd0EQQ=
+		</data>
 		<key>faceid.png</key>
 		<data>
 		iaM6gOUJcBytCECXUIkCOJJN6Lk=
 		</data>
-		<key>lankapay_new.der</key>
+		<key>lankapay.der</key>
 		<data>
-		GMZkRUXd+28/YIw+XM62SeElUSQ=
-		</data>
-		<key>lankapay_old.cer</key>
-		<data>
-		k+TO7kFVOmUSl8g52eYrDzU2i/4=
+		FV79aBKFmHfhNAH4SHinh4dVZGM=
 		</data>
 		<key>touchid.jpg</key>
 		<data>
@@ -147,7 +155,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hwYCQiVwKVz7fhmXs1AX40FOI9SrsGapp5d8Ij3WA1A=
+			V3SCNk3Or2Dnvooy3rsu1XFXa+RRSPOC2j2RPYRzsQk=
 			</data>
 		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -175,7 +183,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UJWwnKSDp2eQAdj8evlzHRzAlrpuNxoO3kWtZnXG91A=
+			i25LtKTbDzSrHqfKoDIxiBzJ9ikaXnGbviJDONyrprI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -192,6 +200,27 @@
 			Qo4tH1z7rCMWj+E8wSva8CLfu3kkZK08se1V0SJuBH0=
 			</data>
 		</dict>
+		<key>api_lankasign_lankaclear_com_cert_out.der</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xzNees6nMQJrWBLLUY1LBwLobQXMoMVIuoDoqRLDrBQ=
+			</data>
+		</dict>
+		<key>api_lankasigntest_lankaclear_com_cert_out.der</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZGXM2bxGGV5CXXphLmbRQnDuqkW/wSebCg0x5TjBBUg=
+			</data>
+		</dict>
+		<key>aunex_certificate_cert_out.der</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			WvxG7VCzanv1wdJh2CEZc6kCynpfyguGL7OVQd5kkT4=
+			</data>
+		</dict>
 		<key>faceid.png</key>
 		<dict>
 			<key>hash2</key>
@@ -199,18 +228,11 @@
 			PRBDGBk9czSAYSAkGPJun67G9YjnEFLMl4VomD2Vd7Q=
 			</data>
 		</dict>
-		<key>lankapay_new.der</key>
+		<key>lankapay.der</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ftijN2A+da4rPO4nV2jNALpOWiNgM1V6PIpewRqd7DI=
-			</data>
-		</dict>
-		<key>lankapay_old.cer</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qNlbqenSNElKtrTSZ4U9X3/i5R7avsK9yYyH55+80sI=
+			26T5kVn/AgDgjQXUmnkXdtVF6CurfPDb/Jo1KTeuPPQ=
 			</data>
 		</dict>
 		<key>touchid.jpg</key>
