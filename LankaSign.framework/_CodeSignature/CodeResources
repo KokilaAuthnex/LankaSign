@@ -10,43 +10,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		KhWmAaUR0B0Jo0/dMfA86TiG9GQ=
-		</data>
-		<key>AuthenticatorScreen.storyboardc/AuthenticatorScreen.nib</key>
-		<data>
-		E1WRctGFZdG0KlWv+8HMg7dotYk=
-		</data>
-		<key>AuthenticatorScreen.storyboardc/Info.plist</key>
-		<data>
-		U7ry1nXM6Asyu7k3g3LX6bcIvfw=
-		</data>
-		<key>AuthenticatorScreen.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
-		<data>
-		qPe05ohPLjCkJ4HRKWfhVF4T4DQ=
-		</data>
-		<key>BiometricView.storyboardc/02s-WF-Qcv-view-0rG-c7-02i.nib</key>
-		<data>
-		GfR3j5uZj8TZfn57dQ/j72mXVNg=
-		</data>
-		<key>BiometricView.storyboardc/BiometricVC.nib</key>
-		<data>
-		jVW6xunyQlqHnKgF9CDPpbNXXTY=
-		</data>
-		<key>BiometricView.storyboardc/Info.plist</key>
-		<data>
-		xeuVrsPg4cVUWLA3Xp7gac2m3wU=
-		</data>
-		<key>ClearView.storyboardc/ClearVC.nib</key>
-		<data>
-		CE3U9hvfDsOQKpZTpdCsByunYyA=
-		</data>
-		<key>ClearView.storyboardc/Info.plist</key>
-		<data>
-		o+hK4e6vxjZnZ72i8JcHD3rHLkE=
-		</data>
-		<key>ClearView.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
-		<data>
-		qLX/y/qEjr1JBzLk0vv4L/qLses=
+		lE31Tg6oT1gMw6/B0ZNTBTd/NbM=
 		</data>
 		<key>Headers/LankaSign-Swift.h</key>
 		<data>
@@ -70,43 +34,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		j7vhJpWpCpoDfzwojcuuyesRdxw=
+		D9wD1yCQD0YgIeZPYxCRa/0b8Og=
 		</data>
 		<key>LICENSE</key>
 		<data>
 		zn9Omj99gx6sT7A7QKecoGAsZ18=
 		</data>
-		<key>MainView.storyboardc/Ai3-9S-mr4-view-FFG-ni-4sC.nib</key>
-		<data>
-		DjaOChp21foF98ZCBVTm/Denzgc=
-		</data>
-		<key>MainView.storyboardc/Info.plist</key>
-		<data>
-		/0v9Io8IxPBE3WivwfILeKjQge0=
-		</data>
-		<key>MainView.storyboardc/MainVC.nib</key>
-		<data>
-		z4D5/v0k7Zc0QHfK7mXHaSr5X64=
-		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		B9WbHFGbn8oCoKr7Nkf2qdzgBjY=
+		kqjj3zTtPdTvzbcrpeAyonHzh7c=
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		XNtj1PM0h+vWpIBcZmQ3MtM5F70=
+		p1DgwCOVFLYszSdm2evwQKFwsyw=
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		LzqlR3W6JLG3DS6dXxt21y0m20o=
+		kmdcA96ndTdMMV4YVrNMTRuopyk=
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		XNtj1PM0h+vWpIBcZmQ3MtM5F70=
+		p1DgwCOVFLYszSdm2evwQKFwsyw=
 		</data>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		S3CF2R2pHWLgPPKltTlAy4rOWcw=
+		BekjwlGWz+Yfmh9/y0fgn4xAjV0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -154,70 +106,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mzz/bO0mlMdRC285kt3ldhGR49Kwv9I6c9v0vvLD8+A=
-			</data>
-		</dict>
-		<key>AuthenticatorScreen.storyboardc/AuthenticatorScreen.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/I+KuiPiuVAvFg3mCsAaeE251/lEJelmwocx2jyggXU=
-			</data>
-		</dict>
-		<key>AuthenticatorScreen.storyboardc/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			R4B8teEzlcRJjzRujCuw57NVketVfapQH27bshB6MBQ=
-			</data>
-		</dict>
-		<key>AuthenticatorScreen.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			eY2xUL0E7RtfU3K2iDgDvZPqP4IO0GDiuyhJho31nbA=
-			</data>
-		</dict>
-		<key>BiometricView.storyboardc/02s-WF-Qcv-view-0rG-c7-02i.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			7QCYHgVuzvQ6N5n4qsm1r2S7K6hiLloEEFLu+vXAtDw=
-			</data>
-		</dict>
-		<key>BiometricView.storyboardc/BiometricVC.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			o+wGg2A/RULvcKujZk8ve3SzYSKV2GamhhD/9GI1318=
-			</data>
-		</dict>
-		<key>BiometricView.storyboardc/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+fMH105ShDMflk7eCY1YAFvRLHWivljica5O9hr2y0A=
-			</data>
-		</dict>
-		<key>ClearView.storyboardc/ClearVC.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Sy7ZJ6x/PWwkSd7wf1ykZcG7JEYOy0IY6iJ1CHsdMsA=
-			</data>
-		</dict>
-		<key>ClearView.storyboardc/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			yfZ2PQLdIdi/CnBP7BJ9Sm07XNtiI7+5jzfOLlmZU54=
-			</data>
-		</dict>
-		<key>ClearView.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			nsijPZpBuwV9GStN+khX14XHNoEEGJ7BaWxSrrmrmVQ=
+			LunqEqJa92f1b5r3EHLqFukyLCCuKslK5YoBYPCrc8g=
 			</data>
 		</dict>
 		<key>Headers/LankaSign-Swift.h</key>
@@ -262,60 +151,39 @@
 			KRTjuLRhoUceegpiT1a1ysJvI0mGwdkqq6reY04CC4w=
 			</data>
 		</dict>
-		<key>MainView.storyboardc/Ai3-9S-mr4-view-FFG-ni-4sC.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			pc87dMZ66GJYG+ehdCks0/gkDjls2Fkhrf3PGxLsA1E=
-			</data>
-		</dict>
-		<key>MainView.storyboardc/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			iOWKxeWUY7ENZMetnoBXKZ+5GJ/ftwXvtXf3AjZfd10=
-			</data>
-		</dict>
-		<key>MainView.storyboardc/MainVC.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			PyPAewethBN2aCyfbXdG3Ilt8TOJZzPiGc3uTpfzCeM=
-			</data>
-		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Alt/yDXLNjPLLuqQFQ783TnWc9LYBPO9XEtQ5kb7VlA=
+			XtGPGyobfXyxJ9Dc3Zqv6sRnwosEXbZ+7Spv5VVyQyU=
 			</data>
 		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			05hE+XJzAkB36MIGuIjiEPUEBPK533OTFTDHl8sCipE=
+			Eo4J8WVts/YpTk47J4eqvh+ptwPVNFBt7eVd8iHwtQ8=
 			</data>
 		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mY50wHOQeMFszI2eOBzUItJ/RQuxEW8uJFRuglwTseA=
+			lRJnwTV9RcRKz6npm9gnHjqB0Y3XhZuvAtgZQ/GZT5c=
 			</data>
 		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			05hE+XJzAkB36MIGuIjiEPUEBPK533OTFTDHl8sCipE=
+			Eo4J8WVts/YpTk47J4eqvh+ptwPVNFBt7eVd8iHwtQ8=
 			</data>
 		</dict>
 		<key>Modules/LankaSign.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w6Y2q4rA6MihIdq7rU6f0EtZObpuB/A+ZGg64bcnni4=
+			LLq/5E6agRRoLr4L3amk15ba3PwIyMA2229KCLG0soo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
