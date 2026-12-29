@@ -3,7 +3,7 @@ Pod::Spec.new do |s|
   # ―――----------------------------------――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
 
   s.name         = "LankaSign"
-  s.version      = "0.1.71"
+  s.version      = "0.1.72"
   s.summary      = "LankaSignSDK for Digital signing."
   s.description  = "Digital signing product created by Authnex"
   s.homepage     = "https://www.authnex.com"
@@ -25,7 +25,6 @@ Pod::Spec.new do |s|
   s.dependency 'SwiftyJSON', '~> 4.0'
   s.dependency 'SwCrypt'
   s.dependency 'SwiftKeychainWrapper', '~> 3.4.0'
-  s.dependency 'SwiftyBeaver'
   s.dependency 'Toast-Swift', '~> 5.0.1'
   s.dependency 'AlamofireImage'
   s.dependency 'OpenSSL-Universal'
